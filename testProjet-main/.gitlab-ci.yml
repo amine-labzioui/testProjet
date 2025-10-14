@@ -1,0 +1,23 @@
+image: python:3.10
+
+stages:
+  - test
+
+before_script:
+  - pip install -r requirements.txt
+
+ui_tests:
+  stage: test
+  script:
+    - pytest UI_Tests/ --alluredir=UI_Tests/reports
+  artifacts:
+    paths:
+      - UI_Tests/reports
+
+api_tests:
+  stage: test
+  script:
+    - pytest API_Tests/ --alluredir=API_Tests/reports
+  artifacts:
+    paths:
+      - API_Tests/reports

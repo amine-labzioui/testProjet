@@ -1,0 +1,25 @@
+{
+	"id": "d5625bae-5b65-4f0a-b16b-d7ae766ca608",
+	"name": "My Collection",
+	"timestamp": "2025-10-14T20:10:43.965Z",
+	"collection_id": "48645862-4d512a5e-3e8b-4492-946e-db4227308e99",
+	"folder_id": 0,
+	"environment_id": "0",
+	"totalPass": 0,
+	"delay": 0,
+	"persist": true,
+	"status": "error",
+	"startedAt": "2025-10-14T20:10:43.563Z",
+	"totalFail": 0,
+	"results": [],
+	"count": 1,
+	"totalTime": 0,
+	"collection": {
+		"requests": [
+			{
+				"id": "4037052f-ca09-473e-8a01-0edd116e2f30",
+				"method": "GET"
+			}
+		]
+	}
+}
